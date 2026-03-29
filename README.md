@@ -83,6 +83,10 @@ npm install -g vsce
 vsce package
 ```
 
+## 免责声明
+
+本项目为非官方社区作品，与 OpenAI 及任何原始主题作者均无关联。所有主题名称仅用于描述性目的。各主题的原始配色方案归其各自作者所有，本项目仅对颜色数据进行 VS Code 格式适配，以 MIT 协议开源发布。
+
 ## 许可证
 
 MIT License — 详见 [LICENSE](./LICENSE) 文件。
