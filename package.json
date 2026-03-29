@@ -1,0 +1,66 @@
+{
+  "name": "codex-theme",
+  "displayName": "Codex Theme Collection",
+  "description": "All official Codex UI themes for VS Code — Everforest, One Dark, Dracula, Solarized, Monokai, GitHub, Nord, Catppuccin, Gruvbox, Tokyo Night, Rose Pine, Ayu, and more.",
+  "version": "1.0.0",
+  "publisher": "codex-themes",
+  "engines": {
+    "vscode": "^1.103.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "codex", "theme", "everforest", "dracula", "one dark", "solarized",
+    "monokai", "github", "nord", "catppuccin", "gruvbox", "tokyo night",
+    "rose pine", "ayu"
+  ],
+  "galleryBanner": {
+    "color": "#1e2029",
+    "theme": "dark"
+  },
+  "activationEvents": [],
+  "main": "./out/extension.js",
+  "contributes": {
+    "themes": [
+      { "label": "Codex \u2014 Everforest Light",        "uiTheme": "vs",      "path": "./themes/codex-everforest-light.json" },
+      { "label": "Codex \u2014 Everforest Dark",         "uiTheme": "vs-dark", "path": "./themes/codex-everforest-dark.json" },
+      { "label": "Codex \u2014 One Dark Pro",            "uiTheme": "vs-dark", "path": "./themes/codex-one-dark.json" },
+      { "label": "Codex \u2014 Dracula",                 "uiTheme": "vs-dark", "path": "./themes/codex-dracula.json" },
+      { "label": "Codex \u2014 Solarized Light",         "uiTheme": "vs",      "path": "./themes/codex-solarized-light.json" },
+      { "label": "Codex \u2014 Solarized Dark",          "uiTheme": "vs-dark", "path": "./themes/codex-solarized-dark.json" },
+      { "label": "Codex \u2014 Monokai",                 "uiTheme": "vs-dark", "path": "./themes/codex-monokai.json" },
+      { "label": "Codex \u2014 GitHub Light",            "uiTheme": "vs",      "path": "./themes/codex-github-light.json" },
+      { "label": "Codex \u2014 GitHub Dark",             "uiTheme": "vs-dark", "path": "./themes/codex-github-dark.json" },
+      { "label": "Codex \u2014 Nord",                    "uiTheme": "vs-dark", "path": "./themes/codex-nord.json" },
+      { "label": "Codex \u2014 Catppuccin Latte",        "uiTheme": "vs",      "path": "./themes/codex-catppuccin-latte.json" },
+      { "label": "Codex \u2014 Catppuccin Mocha",        "uiTheme": "vs-dark", "path": "./themes/codex-catppuccin-mocha.json" },
+      { "label": "Codex \u2014 Gruvbox Light",           "uiTheme": "vs",      "path": "./themes/codex-gruvbox-light.json" },
+      { "label": "Codex \u2014 Gruvbox Dark",            "uiTheme": "vs-dark", "path": "./themes/codex-gruvbox-dark.json" },
+      { "label": "Codex \u2014 Tokyo Night",             "uiTheme": "vs-dark", "path": "./themes/codex-tokyo-night.json" },
+      { "label": "Codex \u2014 Tokyo Night Storm",       "uiTheme": "vs-dark", "path": "./themes/codex-tokyo-night-storm.json" },
+      { "label": "Codex \u2014 Ros\u00e9 Pine",           "uiTheme": "vs-dark", "path": "./themes/codex-rose-pine.json" },
+      { "label": "Codex \u2014 Ros\u00e9 Pine Dawn",      "uiTheme": "vs",      "path": "./themes/codex-rose-pine-dawn.json" },
+      { "label": "Codex \u2014 Ayu Dark",               "uiTheme": "vs-dark", "path": "./themes/codex-ayu-dark.json" },
+      { "label": "Codex \u2014 Ayu Light",              "uiTheme": "vs",      "path": "./themes/codex-ayu-light.json" }
+    ]
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "pretest": "npm run compile && npm run lint",
+    "lint": "eslint src",
+    "test": "vscode-test"
+  },
+  "devDependencies": {
+    "@types/vscode": "^1.103.0",
+    "@types/mocha": "^10.0.10",
+    "@types/node": "22.x",
+    "typescript-eslint": "^8.56.1",
+    "eslint": "^9.39.3",
+    "typescript": "^5.9.3",
+    "@vscode/test-cli": "^0.0.12",
+    "@vscode/test-electron": "^2.5.2"
+  }
+}
