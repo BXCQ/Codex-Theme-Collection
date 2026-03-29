@@ -4,6 +4,10 @@
   "description": "All official Codex UI themes for VS Code — Everforest, One Dark, Dracula, Solarized, Monokai, GitHub, Nord, Catppuccin, Gruvbox, Tokyo Night, Rose Pine, Ayu, and more.",
   "version": "1.0.0",
   "publisher": "codex-themes",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/BXCQ/Codex-Theme-Collection.git"
+  },
   "engines": {
     "vscode": "^1.103.0"
   },
